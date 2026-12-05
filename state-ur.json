@@ -1,0 +1,38 @@
+[
+  {
+    "name": "フレール西経堂",
+    "area": "世田谷区",
+    "address": "世田谷区船橋5-17",
+    "access": "小田急小田原線「千歳船橋」駅 徒歩11～15分 / 小田急小田原線「経堂」駅 徒歩11～19分 / 京王線「八幡山」駅バス4～5分 徒歩5～9分",
+    "layout": "2DK",
+    "floor_area": "52㎡",
+    "floor": "4階",
+    "rent": "193,300円",
+    "common_fee": "5,470円",
+    "shisya": "20",
+    "danchi": "544",
+    "shikibetu": "0",
+    "room_id": "000210401",
+    "room_no": "401号室",
+    "detail_url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_5440_room.html?JKSS=000210401",
+    "thumbnail_url": "https://chintai.r6.ur-net.go.jp/chintai/img_photo/20/20_544/20_544_photo_s.jpg"
+  },
+  {
+    "name": "光が丘パークタウン ゆりの木通り３３番街",
+    "area": "板橋区",
+    "address": "板橋区赤塚新町3-33",
+    "access": "東京メトロ有楽町線「地下鉄赤塚」駅 徒歩4～5分 / 東武東上線「下赤塚」駅 徒歩7～8分 / 都営大江戸線「光が丘」駅 徒歩23～25分",
+    "layout": "1LDK",
+    "floor_area": "55㎡",
+    "floor": "3階",
+    "rent": "160,100円",
+    "common_fee": "9,800円",
+    "shisya": "20",
+    "danchi": "680",
+    "shikibetu": "1",
+    "room_id": "000040302",
+    "room_no": "302号室",
+    "detail_url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_6801_room.html?JKSS=000040302",
+    "thumbnail_url": "https://chintai.r6.ur-net.go.jp/chintai/img_photo/20/20_680/20_680_photo_s.jpg"
+  }
+]
